@@ -2,13 +2,13 @@
 export const household = { name: 'Wijaya', members: 4, city: 'Jakarta', month: 'November 2026', period: '2026-11', today: '2026-11-26', income: [{ name: 'Ayah', amount: 7000000 }, { name: 'Ibu', amount: 5000000 }] };
 export const categories = [
   { id: 'food', name: 'Makanan & Belanja Harian', short: 'Makanan', budget: 2800000, actual: 2745000, color: '#1B4332', symbol: '01' },
-  { id: 'home', name: 'Perumahan', detail: 'Sewa + listrik + air + internet', short: 'Perumahan', budget: 2400000, actual: 2385000, color: '#527864', symbol: '02' },
-  { id: 'transport', name: 'Transportasi', short: 'Transportasi', budget: 1200000, actual: 1312000, color: '#9BAF89', symbol: '03' },
-  { id: 'education', name: 'Pendidikan', short: 'Pendidikan', budget: 1500000, actual: 1500000, color: '#C9C59E', symbol: '04' },
-  { id: 'health', name: 'Kesehatan', short: 'Kesehatan', budget: 400000, actual: 285000, color: '#D97706', symbol: '05' },
+  { id: 'home', name: 'Perumahan', detail: 'Sewa + listrik + air + internet', short: 'Perumahan', budget: 2400000, actual: 2385000, color: '#4E7260', symbol: '02' },
+  { id: 'transport', name: 'Transportasi', short: 'Transportasi', budget: 1200000, actual: 1312000, color: '#57704B', symbol: '03' },
+  { id: 'education', name: 'Pendidikan', short: 'Pendidikan', budget: 1500000, actual: 1500000, color: '#7A6F3F', symbol: '04' },
+  { id: 'health', name: 'Kesehatan', short: 'Kesehatan', budget: 400000, actual: 285000, color: '#B45309', symbol: '05' },
   { id: 'fun', name: 'Hiburan & Gaya Hidup', short: 'Hiburan', budget: 600000, actual: 742000, color: '#C2410C', symbol: '06' },
-  { id: 'clothes', name: 'Pakaian & Perawatan', short: 'Pakaian', budget: 350000, actual: 298000, color: '#B68C76', symbol: '07' },
-  { id: 'other', name: 'Lain-lain', short: 'Lain-lain', budget: 150000, actual: 96000, color: '#D9CDB8', symbol: '08' }
+  { id: 'clothes', name: 'Pakaian & Perawatan', short: 'Pakaian', budget: 350000, actual: 298000, color: '#8A5A3B', symbol: '07' },
+  { id: 'other', name: 'Lain-lain', short: 'Lain-lain', budget: 150000, actual: 96000, color: '#7D6445', symbol: '08' }
 ];
 const entries = [
   ['food',3,'Pasar Tradisional',385000], ['food',6,'Supermarket',512000], ['food',10,'Pasar Tradisional',340000], ['food',14,'Supermarket',468000], ['food',20,'Pasar Tradisional',395000], ['food',25,'Supermarket',645000],
